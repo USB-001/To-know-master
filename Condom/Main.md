@@ -1,6 +1,3 @@
-### **1. 🛡️ Détection des Rootkits et des Malwares**
-
-Ces outils sont votre première ligne de défense contre les logiciels malveillants dissimulés sur votre système.
 
 ---
 
@@ -24,6 +21,9 @@ Ces outils sont votre première ligne de défense contre les logiciels malveilla
 -----
 
 
+### **1. 🛡️ Détection des Rootkits et des Malwares**
+
+Ces outils sont votre première ligne de défense contre les logiciels malveillants dissimulés sur votre système.
 
 #### **RKHunter (Rootkit Hunter)**
 
